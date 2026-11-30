@@ -28,9 +28,15 @@ each building a different piece of the app in its own copy of the code (a "lane"
 | [after-a-freeze](skills/after-a-freeze) | Recover cleanly after the computer runs out of memory and things freeze | Too many programs building at once froze the whole machine |
 | [be-curious](skills/be-curious) | Re-test an old "that can't be done" against today's versions before repeating it | Two "impossible"s from two-month-old notes turned out to be possible after twenty minutes of looking |
 
-## Using one
+## Using them
 
-You need Claude Code. Copy a skill's folder into your skills folder, then start a new session:
+You need Claude Code. To install all nine as one plugin, type this in Claude Code:
+
+```
+/plugin install scar-tissue --marketplace StopBanning/scar-tissue
+```
+
+Or take just one: copy a skill's folder into your skills folder, then start a new session:
 
 ```
 cp -r skills/sanity-check ~/.claude/skills/

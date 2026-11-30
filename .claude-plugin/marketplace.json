@@ -1,0 +1,15 @@
+{
+  "name": "scar-tissue",
+  "description": "Skills for Claude Code, each written right after something went wrong.",
+  "owner": {
+    "name": "StopBanning",
+    "url": "https://github.com/StopBanning"
+  },
+  "plugins": [
+    {
+      "name": "scar-tissue",
+      "source": "./",
+      "description": "Nine rulebooks for an AI assistant, each written right after something went wrong."
+    }
+  ]
+}

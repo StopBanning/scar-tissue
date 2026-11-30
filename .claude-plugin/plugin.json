@@ -1,0 +1,13 @@
+{
+  "name": "scar-tissue",
+  "description": "Nine rulebooks for an AI assistant, each written right after something went wrong.",
+  "version": "1.0.0",
+  "author": {
+    "name": "StopBanning",
+    "url": "https://github.com/StopBanning"
+  },
+  "homepage": "https://github.com/StopBanning/scar-tissue",
+  "repository": "https://github.com/StopBanning/scar-tissue",
+  "license": "MIT",
+  "keywords": ["skills", "verification", "agents", "workflow"]
+}
