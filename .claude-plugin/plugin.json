@@ -1,7 +1,7 @@
 {
   "name": "scar-tissue",
-  "description": "Nine rulebooks for an AI assistant, each written right after something went wrong.",
-  "version": "1.0.0",
+  "description": "Ten rulebooks for an AI assistant, each written right after something went wrong.",
+  "version": "1.1.0",
   "author": {
     "name": "StopBanning",
     "url": "https://github.com/StopBanning"

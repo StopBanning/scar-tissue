@@ -1,6 +1,6 @@
 # scar-tissue
 
-Nine rulebooks for an AI assistant, each written right after something went wrong.
+Ten rulebooks for an AI assistant, each written right after something went wrong.
 
 ## What this is, in plain words
 
@@ -14,7 +14,7 @@ rules that stop it happening again. The mistake is the wound; the rule is the sc
 They came from building an open-source desktop app called Locust, where one assistant ran several AI agents at once,
 each building a different piece of the app in its own copy of the code (a "lane"). The skills call it "the app".
 
-## The nine skills
+## The ten skills
 
 | Skill | What it makes the assistant do | The mistake behind it |
 |---|---|---|
@@ -27,10 +27,11 @@ each building a different piece of the app in its own copy of the code (a "lane"
 | [repo-verdict](skills/repo-verdict) | Give a straight answer on a project someone links: useful, interesting, or skip | A project bragged about a speed-up that wasn't in its public code |
 | [after-a-freeze](skills/after-a-freeze) | Recover cleanly after the computer runs out of memory and things freeze | Too many programs building at once froze the whole machine |
 | [be-curious](skills/be-curious) | Re-test an old "that can't be done" against today's versions before repeating it | Two "impossible"s from two-month-old notes turned out to be possible after twenty minutes of looking |
+| [ratchet](skills/ratchet) | Have a strong AI plan the work and a cheaper one do it, with a finish line the cheaper one can't move | A test helper had a bug written into it as the right answer, so copying it would have kept the bug and still passed |
 
 ## Using them
 
-You need Claude Code. To install all nine as one plugin, type this in Claude Code:
+You need Claude Code. To install all ten as one plugin, type this in Claude Code:
 
 ```
 /plugin install scar-tissue --marketplace StopBanning/scar-tissue
@@ -42,7 +43,8 @@ Or take just one: copy a skill's folder into your skills folder, then start a ne
 cp -r skills/sanity-check ~/.claude/skills/
 ```
 
-Each skill is a single `SKILL.md` file written in plain text, so you can read one before you use it. Some name commands
+Each skill is a `SKILL.md` file written in plain text, so you can read one before you use it (`ratchet` also has a
+`references` folder it reads as it goes). Some name commands
 or tools from the Locust project: swap in your own.
 
 ## License
